@@ -1,5 +1,7 @@
 # Token Radar — make.fun bounty `token-radar-01`
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) [![rank](https://make.fun/badge/token-radar-01/qiangxin717-lgtm/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) [![reward](https://make.fun/badge/token-radar-01/qiangxin717-lgtm/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 Build the best token launch radar: a dashboard that finds pre-token protocols,
 ranks them by implied value, and shows a reader how to farm each one.
 $1,325 in USDC, entries close 2026-12-14 10:00 UTC (18:00 Beijing).
